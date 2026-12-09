@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/css/index.css?v=3">
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
@@ -74,49 +74,61 @@
                 <a href="https://scholar.google.com/citations?user=_V1aEUcAAAAJ&hl=zh-CN" target="_blank">Ruofei Lai</a>,
               </span>
               <span class="author-block">
-                <a href="https://scholar.google.ca/citations?user=BDTV6PQAAAAJ&hl=en" target="_blank">Yang Ren</a>,
+                <a href="https://scholar.google.ca/citations?user=BDTV6PQAAAAJ&hl=en" target="_blank">Yang Ren</a>
               </span>
+              and
               <span class="author-block">
-                <a href="https://knowledge-representation.org/j.z.pan/" target="_blank">Jeff Z. Pan</a>,
+                <a href="https://knowledge-representation.org/j.z.pan/" target="_blank">Jeff Z. Pan</a>
               </span>
             </div>
 
             <div class="is-size-5 publication-authors">
               <span class="author-block">
-                <span>Huawei Technologies Co., Ltd., Edinburgh, United Kingdom</span><br>Submitted to ACL 2025
+                <span>Huawei Technologies R&amp;D (UK) Ltd.</span><br>ACL 2025 Findings
               </span>
               <span class="eql-cntrb"><small><br><sup>†</sup>Equal Contribution</small></span>
             </div>
 
             <div class="column has-text-centered">
               <div class="publication-links">
-                <!-- Arxiv link -->
+                <!-- ACL Anthology Paper Link -->
                 <span class="link-block">
-                  <a href="https://arxiv.org/abs/2412.18431" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <a href="https://aclanthology.org/2025.findings-acl.624/" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
-                      <i class="ai ai-arxiv" style="color: #B31B1B;"></i>
+                      <img src="static/images/acl-logo.svg" alt="ACL Anthology" class="pub-link-icon pub-link-icon-acl">
                     </span>
-                    <span>arXiv</span>
+                    <span>Paper</span>
                   </a>
                 </span>
 
-                <!-- PDF Link -->
+                <!-- openJiuwen Code: GeAR -->
                 <span class="link-block">
-                  <a href="static/pdfs/gear-pdf.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <a href="https://github.com/openJiuwen-ai/agent-core/blob/develop/docs/en/2.Development%20Guide/API%20Docs/openjiuwen.core/retrieval/retriever/agentic_retriever.md" target="_blank" rel="noopener noreferrer" title="Full GeAR multi-step agent (AgenticRetriever in openJiuwen)" class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
+                      <img src="static/images/openjiuwen-logo.svg" alt="openJiuwen" class="pub-link-icon">
                     </span>
-                    <span>PDF</span>
+                    <span>GeAR Code</span>
                   </a>
                 </span>
 
-                <!-- Code Snippets Link -->
+                <!-- openJiuwen Code: SyncGE (lightweight) -->
+                <span class="link-block">
+                  <a href="https://github.com/openJiuwen-ai/agent-core/blob/develop/docs/en/2.Development%20Guide/API%20Docs/openjiuwen.core/retrieval/retriever/graph_retriever.md" target="_blank" rel="noopener noreferrer" title="Lightweight single-step graph expansion (GraphRetriever in openJiuwen)" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <img src="static/images/openjiuwen-logo.svg" alt="openJiuwen" class="pub-link-icon">
+                    </span>
+                    <span>SyncGE Code</span>
+                    <span class="pub-link-badge">lite</span>
+                  </a>
+                </span>
+
+                <!-- Pseudocode Link -->
                 <span class="link-block">
                   <a href="#code-snippets" class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fas fa-code"></i>
                     </span>
-                    <span>Code Snippets</span>
+                    <span>Pseudocode</span>
                   </a>
                 </span>
               </div>
@@ -585,9 +597,9 @@
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column has-text-centered">
-        <a href="https://arxiv.org/abs/2412.18431" target="_blank" class="button is-large cta-button">
+        <a href="https://aclanthology.org/2025.findings-acl.624/" target="_blank" rel="noopener noreferrer" class="button is-large cta-button">
           <span class="icon">
-            <i class="ai ai-arxiv"></i>
+            <img src="static/images/acl-logo.svg" alt="ACL Anthology" class="pub-link-icon pub-link-icon-acl">
           </span>
           <span>Read our paper</span>
         </a>
@@ -604,12 +616,54 @@
   <section class="section hero is-light" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>@article{shen2024gear,
-  title={GeAR: Graph-enhanced Agent for Retrieval-augmented Generation},
-  author={Shen, Zhili and Diao, Chenxin and Vougiouklis, Pavlos and Merita, Pascual and Piramanayagam, Shriram and Graux, Damien and Tu, Dandan and Jiang, Zeren and Lai, Ruofei and Ren, Yang and Pan, Jeff Z.},
-  journal={arXiv preprint arXiv:2412.18431},
-  year={2024}
+      <div class="code-window">
+        <button type="button" class="button is-small is-dark bibtex-copy-btn" id="bibtex-copy-btn" aria-label="Copy BibTeX to clipboard">
+          <span class="copy-state-default">
+            <i class="far fa-copy" aria-hidden="true"></i>
+            <span>Copy</span>
+          </span>
+          <span class="copy-state-copied" hidden>
+            <i class="fas fa-check" aria-hidden="true"></i>
+            <span>Copied!</span>
+          </span>
+        </button>
+        <div class="code-content-container">
+          <div class="code-content active">
+            <pre><code id="bibtex-code">@inproceedings{shen-etal-2025-gear,
+    title = "{G}e{AR}: Graph-enhanced Agent for Retrieval-augmented Generation",
+    author = "Shen, Zhili  and
+      Diao, Chenxin  and
+      Vougiouklis, Pavlos  and
+      Merita, Pascual  and
+      Piramanayagam, Shriram  and
+      Chen, Enting  and
+      Graux, Damien  and
+      Melo, Andre  and
+      Lai, Ruofei  and
+      Jiang, Zeren  and
+      Li, Zhongyang  and
+      Qi, Ye  and
+      Ren, Yang  and
+      Tu, Dandan  and
+      Pan, Jeff Z.",
+    editor = "Che, Wanxiang  and
+      Nabende, Joyce  and
+      Shutova, Ekaterina  and
+      Pilehvar, Mohammad Taher",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2025",
+    month = jul,
+    year = "2025",
+    address = "Vienna, Austria",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.findings-acl.624/",
+    doi = "10.18653/v1/2025.findings-acl.624",
+    pages = "12049--12072",
+    ISBN = "979-8-89176-256-5",
+    abstract = "Retrieval-augmented Generation (RAG) relies on effective retrieval capabilities, yet traditional sparse and dense retrievers inherently struggle with multi-hop retrieval scenarios. In this paper, we introduce GeAR, a system that advances RAG performance through two key innovations: (i) an efficient graph expansion mechanism that augments any conventional base retriever, such as BM25, and (ii) an agent framework that incorporates the resulting graph-based retrieval into a multi-step retrieval framework. Our evaluation demonstrates GeAR{'}s superior retrieval capabilities across three multi-hop question answering datasets. Notably, our system achieves state-of-the-art results with improvements exceeding 10{\%} on the challenging MuSiQue dataset, while consuming fewer tokens and requiring fewer iterations than existing multi-step retrieval systems. The project page is available at \url{https://gear-rag.github.io}."
 }</code></pre>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -644,6 +698,47 @@
         button.classList.toggle('fa-chevron-up');
       });
     });
+
+    const bibtexCopyBtn = document.getElementById('bibtex-copy-btn');
+    const bibtexCode = document.getElementById('bibtex-code');
+    if (bibtexCopyBtn && bibtexCode) {
+      const defaultState = bibtexCopyBtn.querySelector('.copy-state-default');
+      const copiedState = bibtexCopyBtn.querySelector('.copy-state-copied');
+      let copyResetTimer;
+
+      const showCopied = () => {
+        bibtexCopyBtn.classList.add('is-copied');
+        if (defaultState) defaultState.hidden = true;
+        if (copiedState) copiedState.hidden = false;
+        clearTimeout(copyResetTimer);
+        copyResetTimer = setTimeout(() => {
+          bibtexCopyBtn.classList.remove('is-copied');
+          if (defaultState) defaultState.hidden = false;
+          if (copiedState) copiedState.hidden = true;
+        }, 2000);
+      };
+
+      const fallbackCopy = (text) => {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showCopied();
+      };
+
+      bibtexCopyBtn.addEventListener('click', function() {
+        const text = bibtexCode.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showCopied).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      });
+    }
   });
   </script>
 
